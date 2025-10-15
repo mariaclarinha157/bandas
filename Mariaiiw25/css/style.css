@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.cima {
+    
+    background-image: linear-gradient(to right,#5f7c8a, rgb(211, 156, 156));
+    /* Gradiente da esquerda para a direita de azul para verde */
+}
+
+body{
+    background-color: #161616;
+}
+.copacabana {
+    font-family: 'Staatliches', sans-serif;
+    font-size: 20px;
+    color: goldenrod;
+    letter-spacing: 4px;
+    transform: scaleY(1.1);
+    text-shadow: 2px 2px #000;
+}
+.beat {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10px;
+    color: #d6202a;
+    letter-spacing: 8px;
+    margin-top: -10px;
+}
+img{
+    padding: 0px;
+    border-radius: 15px;
+    width: 150px;
+}
+main{
+    padding: 5px;
+}
+.Integrantes h3{
+    color: aliceblue;
+    margin-top:20px;
+}
+.Integrantes h2{    color: #d6202a;
+    font-family: 'Orbitron', sans-serif;
+}
+
+
+
+
+
+Pennywise  PESQUISAR!!!
